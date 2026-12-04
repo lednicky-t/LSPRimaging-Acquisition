@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "lspri-acquisition"
 description = "Multispectral imaging (camera + illumination) LSPR acquisition application."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 dynamic = ["version"]
 dependencies = [
     "h5py",
